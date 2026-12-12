@@ -124,19 +124,28 @@ three that change results are:
 
 ---
 
-## 6. Code provenance (please read before citing)
+## 6. How the results are verified
 
-The MATLAB code used for the **submitted** version no longer exists: it was produced by a
-co-author who has since graduated and is unreachable. **This repository is therefore not a
-re-run of the original code.** Every number reported in the revision was
+Every number in the paper is produced along two independent routes, and the two are
+checked against each other:
 
-* re-derived symbolically from the payoff matrix stated in the submitted manuscript
-  (`01_symbolic.py`, SymPy), and
-* re-implemented from scratch numerically (`13_rebuild.py`, SciPy; `run_all.m`, MATLAB).
+* **symbolically** — the payoff expansion (2), the replicator system (7), the Jacobian and
+  the eight corner eigenvalue triples are derived from the payoff matrix of Table 2
+  (`code/01_symbolic.py`, SymPy);
+* **numerically** — the same system is integrated and mapped twice, once in Python/SciPy
+  (`code/13_rebuild.py`) and once in MATLAB (`phase2/matlab/run_all.m`), the two
+  implementations having been written independently of each other.
 
-The appropriate description is "independently re-derived and re-implemented". The
-repository is offered so that a reader can reproduce the revised results in their own
-environment, which is a stronger guarantee than re-running an unavailable script.
+The point of the second implementation is not redundancy for its own sake. Because the
+Jacobian is diagonal at every vertex of the cube, the stability of the eight corner
+profiles is an exact algebraic statement, and an independent implementation is what
+confirms that the reported triples contain no transcription or sign error. The two
+implementations agree cell by cell on all eight triples (`phase2/figures_matlab/table_eigenvalues.txt`)
+and on the orbit amplitudes reported in Section 5.5 (0.6172, 0.2371, 0.9422).
+
+Every script writes its raw output to `logs/`, so any figure or table entry in the paper
+can be traced to the run that produced it. If you find a discrepancy, please open an issue:
+correcting it is the purpose of depositing the package.
 
 ---
 

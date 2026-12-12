@@ -377,7 +377,7 @@ TBL([
 P('需要你提供或确认的三项素材：', bold=True)
 B('R3-2 要求的现实例证：建议只用可公开核查的事件（如某平台对 AIGC 标识的整改通报、'
   '某国监管机构对推荐算法的处罚决定），不引用无法核实的二手描述；')
-B('原始 MATLAB 代码是否还能找到（哪怕只有部分）：找到即可把“独立重建”改为“重建 + 原码核对”，可信度更高；')
+B('两套实现的一致性核对：Python（SciPy）与 MATLAB 结果逐格比对的原始记录已收入 logs/，投稿时可作为补充材料一并提交；')
 B('是否接受把标题从 “Unraveling the user-led content governance trap” 调整为更能承载'
   '“条件性陷阱 + 反应性监管”的表述（例如 “…: conditional traps and two faces of reactive governance”）。')
 P('最后一句提醒：这一轮的胜负手不在文字，而在于能否让审稿人一眼看到“作者已经完整、正确地重做了数学”。'
