@@ -1,0 +1,29 @@
+=== derived payoff differences ===
+dP = -C_p2 + f_p + gamma*(-R_p2*beta + R_p2)
+dB = C_b + E_m + E_u*u_1 - E_u + alpha*(-E_u*u_1*u_2 + E_u*u_2 + f_b1*u_2 + f_b2*u_2) + gamma*(R_b - alpha*f_b1*u_2 + f_b1)
+dU = -C_u + alpha*(beta*f_u*u_2 - f_u*u_2) - beta*f_u + f_u
+
+dP matches Eq(7): True
+dB matches Eq(7): True
+dU matches Eq(7): True
+
+manuscript E12 identical to derived E12: False
+manuscript E31 identical to derived E31: True
+manuscript E32 identical to derived E32: True
+residual E12(man) - E12(derived) = E_u*alpha*(gamma - 1)*(u_1 - 1)*(2*u_2 - 1)
+residual E31(man) - E31(derived) = 0
+
+=== Jacobian ===
+[(2*alpha - 1)*(C_p2 + R_p2*beta*gamma - R_p2*gamma - f_p), R_p2*alpha*gamma*(alpha - 1), R_p2*alpha*(alpha - 1)*(beta - 1)]
+[-beta*u_2*(beta - 1)*(-E_u*u_1 + E_u - f_b1*gamma + f_b1 + f_b2), -(2*beta - 1)*(C_b + E_m - E_u*alpha*u_1*u_2 + E_u*alpha*u_2 + E_u*u_1 - E_u + R_b*gamma - alpha*f_b1*gamma*u_2 + alpha*f_b1*u_2 + alpha*f_b2*u_2 + f_b1*gamma), -beta*(beta - 1)*(R_b - alpha*f_b1*u_2 + f_b1)]
+[-f_u*gamma*u_2*(beta - 1)*(gamma - 1), -f_u*gamma*(gamma - 1)*(alpha*u_2 - 1), (2*gamma - 1)*(C_u - alpha*beta*f_u*u_2 + alpha*f_u*u_2 + beta*f_u - f_u)]
+
+=== corner eigenvalues (diagonal of J at vertices) ===
+E1(0,0,0) l1 = -C_p2 + f_p | l2 = C_b + E_m + E_u*u_1 - E_u | l3 = -C_u + f_u
+E2(0,0,1) l1 = -C_p2 + R_p2 + f_p | l2 = C_b + E_m + E_u*u_1 - E_u + R_b + f_b1 | l3 = C_u - f_u
+E3(0,1,0) l1 = -C_p2 + f_p | l2 = -C_b - E_m - E_u*u_1 + E_u | l3 = -C_u
+E4(0,1,1) l1 = -C_p2 + f_p | l2 = -C_b - E_m - E_u*u_1 + E_u - R_b - f_b1 | l3 = C_u
+E5(1,0,0) l1 = C_p2 - f_p | l2 = C_b + E_m - E_u*u_1*u_2 + E_u*u_1 + E_u*u_2 - E_u + f_b1*u_2 + f_b2*u_2 | l3 = -C_u - f_u*u_2 + f_u
+E6(1,0,1) l1 = C_p2 - R_p2 - f_p | l2 = C_b + E_m - E_u*u_1*u_2 + E_u*u_1 + E_u*u_2 - E_u + R_b + f_b1 + f_b2*u_2 | l3 = C_u + f_u*u_2 - f_u
+E7(1,1,0) l1 = C_p2 - f_p | l2 = -C_b - E_m + E_u*u_1*u_2 - E_u*u_1 - E_u*u_2 + E_u - f_b1*u_2 - f_b2*u_2 | l3 = -C_u
+E8(1,1,1) l1 = C_p2 - f_p | l2 = -C_b - E_m + E_u*u_1*u_2 - E_u*u_1 - E_u*u_2 + E_u - R_b - f_b1 - f_b2*u_2 | l3 = C_u

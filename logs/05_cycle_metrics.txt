@@ -1,0 +1,5 @@
+fp  u2   Eu  alpha[min,max]  beta[min,max]  period
+D:\喻娟\广工资料\100 学习\120 论文\已投稿的论文\22.基于演化博弈的生成式AI短视频监管机制研究\4 International Journal of Information Management\重投\26.12 第二次返修\GPT\二修材料包\code\05_cycle_metrics.py:7: RuntimeWarning: overflow encountered in scalar multiply
+  return [a*(1-a)*dP,b*(1-b)*dB]
+D:\喻娟\广工资料\100 学习\120 论文\已投稿的论文\22.基于演化博弈的生成式AI短视频监管机制研究\4 International Journal of Information Management\重投\26.12 第二次返修\GPT\二修材料包\code\05_cycle_metrics.py:6: RuntimeWarning: invalid value encountered in scalar multiply
+  dB=(p['Em']+p['Cb']+g*p['Rb']+(g+a*p['u2']*(1-g))*p['fb1']+a*p['u2']*p['fb2']-(1-p['u1'])*(1-a*p['u2'])*p['Eu'])

@@ -1,0 +1,12 @@
+==========================================================================
+1. VERIFICATION OF THE PUBLISHED SCENARIOS
+==========================================================================
+-- Scenario I   (fp=30,  u2=0.4, Eu=200)
+   E1: lambda = [-50.  60.  15.]  stable=False
+   E2: lambda = [-20. 135. -15.]  stable=False
+   E3: lambda = [-50. -60.  -5.]  stable=True
+   E4: lambda = [ -50. -135.    5.]  stable=False
+   E5: lambda = [ 50. 152.   7.]  stable=False
+   E6: lambda = [ 20. 207.  -7.]  stable=False
+   E7: lambda = [  50. -152.   -5.]  stable=False
+   E8: lambda = [  50. -207.    5.]  stable=False

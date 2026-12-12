@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the manuscript below."
+title: "Replication package for 'Conditional traps and the two faces of reactive governance: institutional deterrence, verification capacity, and the allocation of accountability in AI-generated short-video ecosystems'"
+version: "2.0"
+date-released: 2026-12-12
+license: MIT
+type: software
+authors:
+  - family-names: Yu
+    given-names: Juan
+    affiliation: Guangdong University of Technology
+repository-code: "https://github.com/wsmlxqa/AIGC-Governance-Trap-Model-IJIM-Revised"
+abstract: >-
+  Symbolic re-derivation, independent Python and MATLAB implementations, figures,
+  tables and numerical logs for the second revision of manuscript JJIM-D-26-00584R1
+  (International Journal of Information Management). The material reproduces the
+  corrected stability conditions of a three-player evolutionary game of platform,
+  creator and user behaviour in AI-generated short-video ecosystems.
+keywords:
+  - evolutionary game theory
+  - platform governance
+  - AI-generated content
+  - short video
+  - replicator dynamics
+  - replication package

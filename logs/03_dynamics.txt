@@ -1,0 +1,63 @@
+========================================================================
+A. EXACT INTERIOR EQUILIBRIA AND STABILITY, Eu=650 crop
+========================================================================
+fp=55 u2=0.2: 0 interior -> none
+fp=55 u2=0.3: 0 interior -> none
+fp=55 u2=0.4: 0 interior -> none
+fp=55 u2=0.5: 0 interior -> none
+fp=55 u2=0.6: 0 interior -> none
+fp=60 u2=0.2: 0 interior -> none
+fp=60 u2=0.3: 0 interior -> none
+fp=60 u2=0.4: 0 interior -> none
+fp=60 u2=0.5: 0 interior -> none
+fp=60 u2=0.6: 0 interior -> none
+fp=65 u2=0.2: 0 interior -> none
+fp=65 u2=0.3: 0 interior -> none
+fp=65 u2=0.4: 0 interior -> none
+fp=65 u2=0.5: 0 interior -> none
+fp=65 u2=0.6: 0 interior -> none
+fp=70 u2=0.2: 0 interior -> none
+fp=70 u2=0.3: 0 interior -> none
+fp=70 u2=0.4: 0 interior -> none
+fp=70 u2=0.5: 0 interior -> none
+fp=70 u2=0.6: 0 interior -> none
+fp=75 u2=0.2: 0 interior -> none
+fp=75 u2=0.3: 0 interior -> none
+fp=75 u2=0.4: 0 interior -> none
+fp=75 u2=0.5: 0 interior -> none
+fp=75 u2=0.6: 0 interior -> none
+fp=79 u2=0.2: 0 interior -> none
+fp=79 u2=0.3: 0 interior -> none
+fp=79 u2=0.4: 0 interior -> none
+fp=79 u2=0.5: 0 interior -> none
+fp=79 u2=0.6: 0 interior -> none
+
+========================================================================
+B. ATTRACTOR CLASSIFICATION (robust)
+========================================================================
+
+-- Eu=200
+fp\u2                     0.1                   0.3                   0.5                   0.7                   0.9
+   30                      E3                    E3                    E3                    E3                    E3
+   45                      E3                    E3                    E3                    E3                    E3
+   55                      E3                    E3                    E3                    E3                    E3
+   65                      E3                    E3                    E3                    E3                    E3
+   75                      E3                    E3                    E3                    E3                    E3
+   80             interior-eq           interior-eq           interior-eq           interior-eq           interior-eq
+  100                      E7                    E7                    E7                    E7                    E7
+  120                      E7                    E7                    E7                    E7                    E7
+
+-- Eu=650
+fp\u2                     0.1                   0.3                   0.5                   0.7                   0.9
+   30                      E2                    E2                    E2                    E2                    E2
+   45                      E2                    E2                    E2                    E2                    E2
+   55                      E6           OSCILLATION           OSCILLATION           OSCILLATION           OSCILLATION
+   65                      E6           OSCILLATION           OSCILLATION           OSCILLATION           OSCILLATION
+   75                      E6           interior-eq           interior-eq           interior-eq           interior-eq
+   80                      E6           interior-eq           interior-eq           interior-eq           interior-eq
+  100                      E6                    E7                    E7                    E7                    E7
+  120                      E6                    E7                    E7                    E7                    E7
+
+========================================================================
+C. DECISIVE OSCILLATION TEST at candidate points (T=20000)
+========================================================================

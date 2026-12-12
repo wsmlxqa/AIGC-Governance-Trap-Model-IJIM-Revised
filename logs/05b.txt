@@ -1,0 +1,13 @@
+fp   u2    Eu  alpha[min,max]     beta[min,max]    period
+ 55  0.30   650  [0.0900,0.8108]  [0.0000,0.8841]    1.99
+ 65  0.30   650  [0.1613,0.7086]  [0.0718,0.9282]    5.78
+ 75  0.30   650  [0.1993,0.6594]  [0.3770,0.9951]    1.51
+ 65  0.20   650  [0.1684,0.9538]  [0.0209,0.9791]    1.25
+ 65  0.50   650  [0.1376,0.3913]  [0.1782,0.8218]    2.99
+D:\喻娟\广工资料\100 学习\120 论文\已投稿的论文\22.基于演化博弈的生成式AI短视频监管机制研究\4 International Journal of Information Management\重投\26.12 第二次返修\GPT\二修材料包\code\05_cycle_metrics.py:5: RuntimeWarning: overflow encountered in exp
+  a=1/(1+np.exp(-q[0])); b=1/(1+np.exp(-q[1]))
+D:\喻娟\广工资料\100 学习\120 论文\已投稿的论文\22.基于演化博弈的生成式AI短视频监管机制研究\4 International Journal of Information Management\重投\26.12 第二次返修\GPT\二修材料包\code\05_cycle_metrics.py:14: RuntimeWarning: overflow encountered in exp
+  a=1/(1+np.exp(-Y[0,20000:])); b=1/(1+np.exp(-Y[1,20000:]))
+ 65  0.30   500  [0.0000,0.0000]  [1.0000,1.0000]     nan
+ 65  0.30   900  [1.0000,1.0000]  [0.0000,0.0000]     nan
+ 60  0.40   800  [0.1689,0.9536]  [0.0000,0.9951]    1.38

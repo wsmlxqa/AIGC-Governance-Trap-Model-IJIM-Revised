@@ -1,0 +1,114 @@
+======================================================================
+1. PUBLISHED SCENARIOS: REPORTED vs RECOMPUTED
+======================================================================
+
+--- I  (Table 4: fp=30, u2=0.4)
+   E2 eigenvalues = [-20.0, 135.0, -15.0]
+   E3 eigenvalues = [-50.0, -60.0, -5.0]
+   E7 eigenvalues = [50.0, -152.0, -5.0]
+   E5 eigenvalues = [50.0, 152.0, 7.0]
+   stable corners: ['E3']
+   IC(0.3, 0.5, 0.4) -> [-0.  1. -0.]
+   IC(0.1, 0.3, 0.2) -> [-0.  1. -0.]
+   IC(0.5, 0.5, 0.5) -> [-0.  1. -0.]
+   IC(0.7, 0.7, 0.6) -> [-0.  1. -0.]
+
+--- II (Table 4: fp=80, u2=0.7)
+   E2 eigenvalues = [30.0, 135.0, -15.0]
+   E3 eigenvalues = [0.0, -60.0, -5.0]
+   E7 eigenvalues = [-0.0, -221.0, -5.0]
+   E5 eigenvalues = [-0.0, 221.0, 1.0]
+   stable corners: []
+   IC(0.3, 0.5, 0.4) -> [ 0.3131  1.     -0.    ]
+   IC(0.1, 0.3, 0.2) -> [ 0.1076  1.     -0.    ]
+   IC(0.5, 0.5, 0.5) -> [ 0.5152  1.     -0.    ]
+   IC(0.7, 0.7, 0.6) -> [ 0.7065  1.     -0.    ]
+
+--- II (Sect 5.4: fp=400,u2=0.3)
+   E2 eigenvalues = [350.0, 135.0, -15.0]
+   E3 eigenvalues = [320.0, -60.0, -5.0]
+   E7 eigenvalues = [-320.0, -129.0, -5.0]
+   E5 eigenvalues = [-320.0, 129.0, 9.0]
+   stable corners: ['E7']
+   IC(0.3, 0.5, 0.4) -> [ 1.  1. -0.]
+   IC(0.1, 0.3, 0.2) -> [ 1.  1. -0.]
+   IC(0.5, 0.5, 0.5) -> [ 1.  1. -0.]
+   IC(0.7, 0.7, 0.6) -> [ 1.  1. -0.]
+
+--- III(Table 4: fp=120,u2=0.9)
+   E2 eigenvalues = [70.0, 135.0, -15.0]
+   E3 eigenvalues = [40.0, -60.0, -5.0]
+   E7 eigenvalues = [-40.0, -267.0, -5.0]
+   E5 eigenvalues = [-40.0, 267.0, -3.0]
+   stable corners: ['E7']
+   IC(0.3, 0.5, 0.4) -> [ 1.  1. -0.]
+   IC(0.1, 0.3, 0.2) -> [ 1.  1. -0.]
+   IC(0.5, 0.5, 0.5) -> [ 1.  1. -0.]
+   IC(0.7, 0.7, 0.6) -> [ 1.  1. -0.]
+
+======================================================================
+2. TRAP E2 STABILITY REGION (analytic)
+======================================================================
+E2 l2 < 0 requires Eu > (Em+Cb+Rb+fb1)/(1-u1) = 537.5
+E2 l1 < 0 requires fp < Cp2 - Rp2 = 50.0
+E2 l3 < 0 requires fu > Cu  (20.0 > 5.0)
+NOTE: u2 does not appear in any E2 condition -> in-stream capacity cannot break the trap.
+NOTE: u1 does appear -> ex-ante screening breaks the trap.
+
+======================================================================
+3. E7 stABILITY AND THE TECHNOLOGY THRESHOLD
+======================================================================
+   Eu= 200: entrepreneur-side E7 condition satisfied for u2 > 0.000   (manuscript Eq.8 would say 0.750)
+   Eu= 350: entrepreneur-side E7 condition satisfied for u2 > 0.000   (manuscript Eq.8 would say 1.500)
+   Eu= 400: entrepreneur-side E7 condition satisfied for u2 > 0.065   (manuscript Eq.8 would say 1.625)
+   Eu= 500: entrepreneur-side E7 condition satisfied for u2 > 0.171   (manuscript Eq.8 would say 1.800)
+   Eu= 600: entrepreneur-side E7 condition satisfied for u2 > 0.256   (manuscript Eq.8 would say 1.917)
+   Eu= 650: entrepreneur-side E7 condition satisfied for u2 > 0.293   (manuscript Eq.8 would say 1.962)
+   Eu= 700: entrepreneur-side E7 condition satisfied for u2 > 0.326   (manuscript Eq.8 would say 2.000)
+   Eu= 900: entrepreneur-side E7 condition satisfied for u2 > 0.431   (manuscript Eq.8 would say 2.111)
+
+======================================================================
+4. INTERIOR EQUILIBRIA AND SEARCH FOR SUSTAINED OSCILLATION
+======================================================================
+interior equilibria found: 3164
+max real part of interior eigenvalues: 1.6777
+locally stable interior equilibria: 0
+stable INTERIOR FOCUS (damped spiral) cases: 0
+
+======================================================================
+5. ATTRACTOR CLASSIFICATION OVER (fp, u2) at selected Eu
+======================================================================
+
+-- Eu=200
+   fp= 30 | u2=0.1:non-corner dynamics | u2=0.3:non-corner dynamics | u2=0.5:non-corner dynamics | u2=0.7:non-corner dynamics | u2=0.9:non-corner dynamics
+   fp= 55 | u2=0.1:non-corner dynamics | u2=0.3:non-corner dynamics | u2=0.5:non-corner dynamics | u2=0.7:non-corner dynamics | u2=0.9:non-corner dynamics
+   fp= 65 | u2=0.1:non-corner dynamics | u2=0.3:non-corner dynamics | u2=0.5:non-corner dynamics | u2=0.7:non-corner dynamics | u2=0.9:non-corner dynamics
+   fp= 75 | u2=0.1:non-corner dynamics | u2=0.3:non-corner dynamics | u2=0.5:non-corner dynamics | u2=0.7:non-corner dynamics | u2=0.9:non-corner dynamics
+   fp= 80 | u2=0.1:non-corner dynamics | u2=0.3:non-corner dynamics | u2=0.5:non-corner dynamics | u2=0.7:non-corner dynamics | u2=0.9:non-corner dynamics
+   fp=120 | u2=0.1:non-corner dynamics | u2=0.3:non-corner dynamics | u2=0.5:non-corner dynamics | u2=0.7:non-corner dynamics | u2=0.9:non-corner dynamics
+
+-- Eu=650
+   fp= 30 | u2=0.1:E2 | u2=0.3:E2 | u2=0.5:E2 | u2=0.7:E2 | u2=0.9:E2
+   fp= 55 | u2=0.1:E6 | u2=0.3:non-corner dynamics | u2=0.5:non-corner dynamics | u2=0.7:non-corner dynamics | u2=0.9:non-corner dynamics
+   fp= 65 | u2=0.1:non-corner dynamics | u2=0.3:non-corner dynamics | u2=0.5:non-corner dynamics | u2=0.7:non-corner dynamics | u2=0.9:non-corner dynamics
+   fp= 75 | u2=0.1:non-corner dynamics | u2=0.3:non-corner dynamics | u2=0.5:non-corner dynamics | u2=0.7:non-corner dynamics | u2=0.9:non-corner dynamics
+   fp= 80 | u2=0.1:non-corner dynamics | u2=0.3:non-corner dynamics | u2=0.5:non-corner dynamics | u2=0.7:non-corner dynamics | u2=0.9:non-corner dynamics
+   fp=120 | u2=0.1:non-corner dynamics | u2=0.3:non-corner dynamics | u2=0.5:non-corner dynamics | u2=0.7:non-corner dynamics | u2=0.9:non-corner dynamics
+
+======================================================================
+6. FACTORIAL DESIGN (low/high fp x low/high u2)
+======================================================================
+
+-- Eu=200
+   A baseline (low,low)     fp= 30 u2=0.1  eigenvalues(E_i)= {'E2': [-20.0, 135.0, -15.0], 'E6': [20.0, 153.0, -13.0], 'E7': [50.0, -83.0, -5.0]}  -> non-corner dynamics
+   B regulation only        fp=120 u2=0.1  eigenvalues(E_i)= {'E2': [70.0, 135.0, -15.0], 'E6': [-70.0, 153.0, -13.0], 'E7': [-40.0, -83.0, -5.0]}  -> non-corner dynamics
+   C technology only        fp= 30 u2=0.9  eigenvalues(E_i)= {'E2': [-20.0, 135.0, -15.0], 'E6': [20.0, 297.0, 3.0], 'E7': [50.0, -267.0, -5.0]}  -> non-corner dynamics
+   D joint                  fp=120 u2=0.9  eigenvalues(E_i)= {'E2': [70.0, 135.0, -15.0], 'E6': [-70.0, 297.0, 3.0], 'E7': [-40.0, -267.0, -5.0]}  -> non-corner dynamics
+
+-- Eu=650
+   A baseline (low,low)     fp= 30 u2=0.1  eigenvalues(E_i)= {'E2': [-20.0, -45.0, -15.0], 'E6': [20.0, -9.0, -13.0], 'E7': [50.0, 79.0, -5.0]}  -> E2
+   B regulation only        fp=120 u2=0.1  eigenvalues(E_i)= {'E2': [70.0, -45.0, -15.0], 'E6': [-70.0, -9.0, -13.0], 'E7': [-40.0, 79.0, -5.0]}  -> non-corner dynamics
+   C technology only        fp= 30 u2=0.9  eigenvalues(E_i)= {'E2': [-20.0, -45.0, -15.0], 'E6': [20.0, 279.0, 3.0], 'E7': [50.0, -249.0, -5.0]}  -> E2
+   D joint                  fp=120 u2=0.9  eigenvalues(E_i)= {'E2': [70.0, -45.0, -15.0], 'E6': [-70.0, 279.0, 3.0], 'E7': [-40.0, -249.0, -5.0]}  -> non-corner dynamics
+
+wrote scan_policy.csv

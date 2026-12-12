@@ -1,0 +1,93 @@
+==========================================================================
+1. VERIFICATION OF THE PUBLISHED SCENARIOS
+==========================================================================
+-- Scenario I   (fp=30,  u2=0.4, Eu=200)
+   E1: lambda = [-50.  60.  15.]  stable=False
+   E2: lambda = [-20. 135. -15.]  stable=False
+   E3: lambda = [-50. -60.  -5.]  stable=True
+   E4: lambda = [ -50. -135.    5.]  stable=False
+   E5: lambda = [ 50. 152.   7.]  stable=False
+   E6: lambda = [ 20. 207.  -7.]  stable=False
+   E7: lambda = [  50. -152.   -5.]  stable=False
+   E8: lambda = [  50. -207.    5.]  stable=False
+   stable vertices: E3   omega-limit: [0. 1. 0.]
+-- Scenario II  (fp=80,  u2=0.7, Eu=200)
+   E1: lambda = [ 0. 60. 15.]  stable=False
+   E2: lambda = [ 30. 135. -15.]  stable=False
+   E3: lambda = [  0. -60.  -5.]  stable=False
+   E4: lambda = [   0. -135.    5.]  stable=False
+   E5: lambda = [ -0. 221.   1.]  stable=False
+   E6: lambda = [-30. 261.  -1.]  stable=False
+   E7: lambda = [  -0. -221.   -5.]  stable=False
+   E8: lambda = [  -0. -261.    5.]  stable=False
+   stable vertices: none (degenerate)   omega-limit: [0.3131 1.     0.    ]
+-- Scenario IIb (fp=400, u2=0.3, Eu=200)
+   E1: lambda = [320.  60.  15.]  stable=False
+   E2: lambda = [350. 135. -15.]  stable=False
+   E3: lambda = [320. -60.  -5.]  stable=False
+   E4: lambda = [ 320. -135.    5.]  stable=False
+   E5: lambda = [-320.  129.    9.]  stable=False
+   E6: lambda = [-350.  189.   -9.]  stable=False
+   E7: lambda = [-320. -129.   -5.]  stable=True
+   E8: lambda = [-320. -189.    5.]  stable=False
+   stable vertices: E7   omega-limit: [1. 1. 0.]
+-- Scenario III (fp=120, u2=0.9, Eu=200)
+   E1: lambda = [40. 60. 15.]  stable=False
+   E2: lambda = [ 70. 135. -15.]  stable=False
+   E3: lambda = [ 40. -60.  -5.]  stable=False
+   E4: lambda = [  40. -135.    5.]  stable=False
+   E5: lambda = [-40. 267.  -3.]  stable=False
+   E6: lambda = [-70. 297.   3.]  stable=False
+   E7: lambda = [ -40. -267.   -5.]  stable=True
+   E8: lambda = [ -40. -297.    5.]  stable=False
+   stable vertices: E7   omega-limit: [1. 1. 0.]
+
+==========================================================================
+2. ANALYTIC THRESHOLDS
+==========================================================================
+   Eu= 200  u2*=-0.261  u2(E6 upper)=-0.750  trap needs Eu>537.5
+   Eu= 350  u2*=+0.000  u2(E6 upper)=-0.312  trap needs Eu>537.5
+   Eu= 400  u2*=+0.065  u2(E6 upper)=-0.212  trap needs Eu>537.5
+   Eu= 500  u2*=+0.171  u2(E6 upper)=-0.050  trap needs Eu>537.5
+   Eu= 600  u2*=+0.256  u2(E6 upper)=+0.074  trap needs Eu>537.5
+   Eu= 650  u2*=+0.293  u2(E6 upper)=+0.125  trap needs Eu>537.5
+   Eu= 700  u2*=+0.326  u2(E6 upper)=+0.171  trap needs Eu>537.5
+   Eu= 900  u2*=+0.431  u2(E6 upper)=+0.315  trap needs Eu>537.5
+
+==========================================================================
+3. REGIME MAP, Eu = 650  (analytic)
+==========================================================================
+   fp\u2     0.1    0.2    0.3    0.4    0.5    0.6    0.7    0.8    0.9
+      30       E2     E2     E2     E2     E2     E2     E2     E2     E2
+      40       E2     E2     E2     E2     E2     E2     E2     E2     E2
+      50     none   none   none   none   none   none   none   none   none
+      55       E6   none   none   none   none   none   none   none   none
+      60       E6   none   none   none   none   none   none   none   none
+      65       E6   none   none   none   none   none   none   none   none
+      70       E6   none   none   none   none   none   none   none   none
+      75       E6   none   none   none   none   none   none   none   none
+      80       E6   none   none   none   none   none   none   none   none
+      90       E6   none     E7     E7     E7     E7     E7     E7     E7
+     100       E6   none     E7     E7     E7     E7     E7     E7     E7
+     120       E6   none     E7     E7     E7     E7     E7     E7     E7
+
+==========================================================================
+4. OMEGA-LIMIT SETS FOR THE PAPER FIGURES
+==========================================================================
+   (a) Scenario I as published: $f_p=30$, $u_2=0.4$, $E end=[0. 1. 0.] amp=[0. 0. 0.] stable=['E3']
+   (b) Scenario I with a high premium: $f_p=30$, $u_2=0 end=[0. 0. 1.] amp=[0. 0. 0.] stable=['E2']
+   (c) Transition at the indifference line: $f_p=80$, $ end=[0.313 1.    0.   ] amp=[0. 0. 0.] stable=[]
+   (d) Maturity: $f_p=120$, $u_2=0.9$, $E_u=200$        end=[1. 1. 0.] amp=[0. 0. 0.] stable=['E7']
+   A: low $f_p$, low $u_2$                              end=[0. 0. 1.] amp=[0. 0. 0.] stable=['E2']
+   B: high $f_p$, low $u_2$                             end=[1. 0. 1.] amp=[0. 0. 0.] stable=['E6']
+   C: low $f_p$, high $u_2$                             end=[0. 0. 1.] amp=[0. 0. 0.] stable=['E2']
+   D: high $f_p$, high $u_2$                            end=[1. 1. 0.] amp=[0. 0. 0.] stable=['E7']
+   oscillation                                          end=[0.994 0.013 1.   ] amp=[0.9689 0.9987 0.    ] stable=[]
+   E6                                                   end=[1. 0. 1.] amp=[0. 0. 0.] stable=['E6']
+
+==========================================================================
+5. OSCILLATION METRICS (tail t>200 of T=300, initial gamma = 0.99)
+==========================================================================
+   ic=(0.3, 0.5, 0.99)  amplitude(alpha)=0.6172  period=0.7485
+   ic=(0.7, 0.2, 0.99)  amplitude(alpha)=0.2371  period=0.6103
+   ic=(0.1, 0.9, 0.99)  amplitude(alpha)=0.9422  period=1.3679
